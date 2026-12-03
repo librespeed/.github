@@ -1,7 +1,8 @@
 # Contributing to LibreSpeed
 
 Bug reports and pull requests are welcome. These rules apply to every
-LibreSpeed repository that has no CONTRIBUTING.md of its own.
+LibreSpeed repository. Some repositories add rules of their own in their
+CONTRIBUTING.md.
 
 - A pull request does one thing. Its description says what changes for a
   user.
